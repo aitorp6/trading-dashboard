@@ -3,7 +3,7 @@
   "accountLabel": "Cuenta Real",
   "accountType": "Real",
   "fromDate": "2026-01-01",
-  "generatedAt": "2026-12-03 16:17:47",
+  "generatedAt": "2026-12-04 08:13:13",
   "source": "db",
   "warnings": [],
   "trades": [
@@ -1518,6 +1518,27 @@
       "commission": 0.0,
       "fee": 0.0,
       "id": 72
+    },
+    {
+      "instrument": "NNQ DEC26",
+      "symbol": "NNQ",
+      "side": "Short",
+      "qty": 1,
+      "entryName": "Sell short",
+      "exitName": "Stop loss",
+      "entryTime": "2026-12-03T21:40:00",
+      "exitTime": "2026-12-03T22:05:15",
+      "durationMin": 25.25,
+      "entryPrice": 27261.0,
+      "exitPrice": 27259.5,
+      "pnl": 0.3,
+      "pnlPoints": 1.5,
+      "mae": 33.5,
+      "mfe": 100.0,
+      "bars": 1,
+      "commission": 0.0,
+      "fee": 0.0,
+      "id": 73
     }
   ]
 }
