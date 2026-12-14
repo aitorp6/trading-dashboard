@@ -3,7 +3,7 @@
   "accountLabel": "Cuenta Real",
   "accountType": "Real",
   "fromDate": "2026-01-01",
-  "generatedAt": "2026-12-14 10:54:00",
+  "generatedAt": "2026-12-14 16:34:00",
   "source": "db",
   "warnings": [],
   "trades": [
@@ -1686,6 +1686,27 @@
       "commission": 0.0,
       "fee": 0.0,
       "id": 80
+    },
+    {
+      "instrument": "NNQ DEC26",
+      "symbol": "NNQ",
+      "side": "Long",
+      "qty": 1,
+      "entryName": "Manual / Sin etiqueta",
+      "exitName": "Close",
+      "entryTime": "2026-12-14T09:35:24",
+      "exitTime": "2026-12-14T09:37:37",
+      "durationMin": 2.22,
+      "entryPrice": 26533.5,
+      "exitPrice": 26579.5,
+      "pnl": 9.2,
+      "pnlPoints": 46.0,
+      "mae": 3.5,
+      "mfe": 183.0,
+      "bars": null,
+      "commission": 0.0,
+      "fee": 0.0,
+      "id": 81
     }
   ]
 }
