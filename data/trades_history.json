@@ -3,7 +3,7 @@
   "accountLabel": "Cuenta Real",
   "accountType": "Real",
   "fromDate": "2026-01-01",
-  "generatedAt": "2026-12-14 18:22:52",
+  "generatedAt": "2026-12-14 19:49:56",
   "source": "db",
   "warnings": [],
   "trades": [
@@ -1728,6 +1728,48 @@
       "commission": 0.0,
       "fee": 0.0,
       "id": 82
+    },
+    {
+      "instrument": "NNQ DEC26",
+      "symbol": "NNQ",
+      "side": "Short",
+      "qty": 1,
+      "entryName": "Manual / Sin etiqueta",
+      "exitName": "Stop loss",
+      "entryTime": "2026-12-14T11:24:53",
+      "exitTime": "2026-12-14T13:42:10",
+      "durationMin": 137.28,
+      "entryPrice": 26497.5,
+      "exitPrice": 26280.0,
+      "pnl": 43.5,
+      "pnlPoints": 217.5,
+      "mae": 217.5,
+      "mfe": 217.5,
+      "bars": null,
+      "commission": 0.0,
+      "fee": 0.0,
+      "id": 83
+    },
+    {
+      "instrument": "NNQ DEC26",
+      "symbol": "NNQ",
+      "side": "Short",
+      "qty": 1,
+      "entryName": "Sell short",
+      "exitName": "Cierre",
+      "entryTime": "2026-12-14T12:00:00",
+      "exitTime": "2026-12-14T13:42:59",
+      "durationMin": 102.98,
+      "entryPrice": 26282.0,
+      "exitPrice": 26288.0,
+      "pnl": -1.2,
+      "pnlPoints": -6.0,
+      "mae": 40.0,
+      "mfe": 212.5,
+      "bars": null,
+      "commission": 0.0,
+      "fee": 0.0,
+      "id": 84
     }
   ]
 }
