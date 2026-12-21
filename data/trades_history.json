@@ -3,7 +3,7 @@
   "accountLabel": "Cuenta Real",
   "accountType": "Real",
   "fromDate": "2026-01-01",
-  "generatedAt": "2026-12-19 09:24:44",
+  "generatedAt": "2026-12-21 20:26:16",
   "source": "db",
   "warnings": [],
   "trades": [
@@ -1875,6 +1875,27 @@
       "commission": 0.0,
       "fee": 0.0,
       "id": 89
+    },
+    {
+      "instrument": "NNQ MAR27",
+      "symbol": "NNQ",
+      "side": "Long",
+      "qty": 1,
+      "entryName": "Buy",
+      "exitName": "Stop loss",
+      "entryTime": "2026-12-20T21:20:00",
+      "exitTime": "2026-12-21T09:39:01",
+      "durationMin": 739.02,
+      "entryPrice": 28166.0,
+      "exitPrice": 28168.0,
+      "pnl": 0.4,
+      "pnlPoints": 2.0,
+      "mae": 23.5,
+      "mfe": 176.0,
+      "bars": 36,
+      "commission": 0.0,
+      "fee": 0.0,
+      "id": 90
     }
   ]
 }
