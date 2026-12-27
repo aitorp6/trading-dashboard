@@ -3,7 +3,7 @@
   "accountLabel": "Cuenta Real",
   "accountType": "Real",
   "fromDate": "2026-01-01",
-  "generatedAt": "2026-12-23 09:28:19",
+  "generatedAt": "2026-12-27 16:32:03",
   "source": "db",
   "warnings": [],
   "trades": [
@@ -1938,6 +1938,48 @@
       "commission": 0.0,
       "fee": 0.0,
       "id": 92
+    },
+    {
+      "instrument": "MNQ MAR27",
+      "symbol": "MNQ",
+      "side": "Long",
+      "qty": 1,
+      "entryName": "Manual / Sin etiqueta",
+      "exitName": "Close",
+      "entryTime": "2026-12-23T11:20:07",
+      "exitTime": "2026-12-23T11:21:31",
+      "durationMin": 1.4,
+      "entryPrice": 27930.5,
+      "exitPrice": 27931.5,
+      "pnl": 0.1,
+      "pnlPoints": 0.05,
+      "mae": 7.0,
+      "mfe": 7.5,
+      "bars": null,
+      "commission": 1.9,
+      "fee": 0.0,
+      "id": 93
+    },
+    {
+      "instrument": "NNQ MAR27",
+      "symbol": "NNQ",
+      "side": "Long",
+      "qty": 1,
+      "entryName": "Manual / Sin etiqueta",
+      "exitName": "Close",
+      "entryTime": "2026-12-23T13:00:12",
+      "exitTime": "2026-12-23T13:08:01",
+      "durationMin": 7.82,
+      "entryPrice": 27999.5,
+      "exitPrice": 28012.5,
+      "pnl": 2.6,
+      "pnlPoints": 13.0,
+      "mae": 8.5,
+      "mfe": 17.0,
+      "bars": null,
+      "commission": 0.0,
+      "fee": 0.0,
+      "id": 94
     }
   ]
 }
